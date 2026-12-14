@@ -1,12 +1,44 @@
-# 🛠️ Tools for AutoCAD
+<p align="center">
+  <img src="./assets/banner.jpg" alt="LUDARP Tools for AutoCAD v2.2 Banner" width="100%" />
+</p>
 
-[![Latest Release](https://img.shields.io/github/v/release/PRADUL-P/Tools-for-AutoCAD?color=brightgreen&label=Release&logo=github)](https://github.com/PRADUL-P/Tools-for-AutoCAD/releases)
-[![AutoCAD Compatibility](https://img.shields.io/badge/AutoCAD-2018%20--%202026-blue?logo=autodesk)](https://github.com/PRADUL-P/Tools-for-AutoCAD)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<h1 align="center">🛠️ LUDARP — Tools for AutoCAD</h1>
 
-> 🔧 **Tools for AutoCAD** is a curated collection of production-grade **AutoLISP scripts and automation tools** designed to supercharge your CAD workflow. Built with a focus on **efficiency, precision, and practical field use**, this repository enables engineers, architects, and drafters to eliminate repetitive tasks, automate complex drawings, and speed up project delivery.
+<p align="center">
+  <strong>Automate • Standardize • Accelerate CAD Workflows</strong>
+</p>
 
-> 🧠 Unlock **CAD automation directly within AutoCAD** — 100% native AutoLISP, zero third-party plugins required. All published tools are **100% tested and verified** for daily production drafting.
+<p align="center">
+  <a href="https://github.com/PRADUL-P/Tools-for-AutoCAD/releases">
+    <img src="https://img.shields.io/github/v/release/PRADUL-P/Tools-for-AutoCAD?color=brightgreen&label=Release&logo=github" alt="Latest Release" />
+  </a>
+  <img src="https://img.shields.io/badge/AutoCAD-2018%20--%202026-blue?logo=autodesk" alt="AutoCAD Compatibility" />
+  <img src="https://img.shields.io/badge/Language-AutoLISP%20%2F%20Visual%20LISP-orange" alt="AutoLISP" />
+  <img src="https://img.shields.io/badge/Zero%20Plugins-100%25%20Native-success" alt="Zero Plugins" />
+  <a href="https://opensource.org/licenses/MIT">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#-published--tested-tools-production-ready">🟢 Published Tools</a> •
+  <a href="#-testing-tools-under-active-evaluation">🟡 Beta Testing</a> •
+  <a href="#-upcoming-features-roadmap">🔮 Roadmap</a> •
+  <a href="https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/All-Published-LISP-Tools.zip">📦 Download All (ZIP)</a> •
+  <a href="#-how-to-load--use">🚀 How to Load</a>
+</p>
+
+---
+
+> 🔧 **Tools for AutoCAD** is a curated collection of production-grade **AutoLISP & Visual LISP automation scripts** built to supercharge daily CAD drafting. Designed with a focus on **speed, precision, and practical field workflows**, these tools eliminate repetitive manual steps—100% native to AutoCAD with **zero third-party plugins required**.
+
+---
+
+## ✨ Key Highlights
+
+| ⚡ Instant Productivity | 🛡️ Production Verified | 🧱 Block & BEDIT Ready | 📦 1-Click Downloads |
+|---|---|---|---|
+| Cut repetitive drafting tasks down to single commands and shortcuts. | Every tool in `Published/` is field-tested for reliability and clean `Ctrl+Z` undo. | Full support for Dynamic Blocks, Attributes, and Block Editor (`BEDIT`). | Grab individual `.zip` / `.lsp` files or the complete bundle in one click. |
 
 ---
 
@@ -14,11 +46,14 @@
 
 ```
 Tools-for-AutoCAD/
-├── README.md                  ← Repository Overview
+├── README.md                  ← Repository Overview & Documentation
+├── assets/
+│   └── banner.jpg             ← LUDARP Tools for AutoCAD Banner
+├── Downloads/                 ← 1-Click ZIP Packages & All-in-One Bundle
 └── LISP/
     ├── README.md              ← LISP Directory & Index
     │
-    ├── Published/             ← Production-Ready & Verified Tools
+    ├── Published/             ← 🟢 Production-Ready & Verified Tools
     │   ├── README.md
     │   ├── XLINE/             ← Multi-spaced construction lines (XVN, XHN, XH, XV, etc.)
     │   ├── TCOUNT_PLUS/       ← Advanced directional renumbering (TC, TCOUNTPLUS)
@@ -29,7 +64,7 @@ Tools-for-AutoCAD/
     │   ├── HIDE_SHOW/         ← Element isolation & visibility tools (HH, IL, HR)
     │   └── Create Similar/    ← Quick creation of matching objects (CS)
     │
-    └── Testing/               ← Tools Under Active Evaluation & Testing
+    └── Testing/               ← 🟡 Tools Under Active Evaluation & Testing
         ├── README.md
         └── AUTODIM/           ← Smart Auto-Dimensioning suite (ADIM, AUTODIM, AD)
 ```
@@ -41,9 +76,9 @@ Tools-for-AutoCAD/
 All tools in this section have been personally tested and verified in real drafting workflows.  
 👉 **[View All GitHub Releases](https://github.com/PRADUL-P/Tools-for-AutoCAD/releases)** | **[📦 Download All-in-One Bundle (ZIP)](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/All-Published-LISP-Tools.zip)**
 
-> 💡 **Download Instructions**:
-> - **Fastest (1-Click Download)**: Click any **`📥 .zip`** link below — your browser will instantly download the file!
-> - **Direct `.lsp` file**: If clicking a **`.lsp`** link, **Right-Click ➜ "Save Link As..."** to save it directly to your folder.
+> 💡 **Download Tip**:
+> - **Fastest (1-Click Download)**: Click any **`📥 .zip`** link below to download immediately.
+> - **Direct `.lsp` file**: **Right-Click ➜ "Save Link As..."** on any `.lsp` link to save it directly.
 
 | Toolset | Commands | Description | 1-Click Download | Direct LSP | Docs |
 |---|---|---|---|---|---|
@@ -53,7 +88,7 @@ All tools in this section have been personally tested and verified in real draft
 | **Block Renamer** | `BRN`, `BNAME`, `BLOCKRENAME` | Fast block renamer: Click-to-rename on screen, dynamic block safe, batch Find/Replace. | [📥 `BLOCK_RENAMER.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/BLOCK_RENAMER.zip) | [`BLOCK_RENAMER.lsp`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/BLOCK_RENAMER/BLOCK_RENAMER.lsp) | [`/BLOCK_RENAMER/`](./LISP/Published/BLOCK_RENAMER/) |
 | **Text/MText to Attribute** | `MT2ATT`, `M2A`, `T2A` | In-place conversion of Text & MText to ATTDEF (preserves case, style, justification). | [📥 `MTEXT2ATTR.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/MTEXT2ATTR.zip) | [`MTEXT2ATTR.lsp`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/MTEXT_TO_ATTR/MTEXT2ATTR.lsp) | [`/MTEXT_TO_ATTR/`](./LISP/Published/MTEXT_TO_ATTR/) |
 | **Selection Tools** | `SA`, `SAT`, `SAL`, `SAC`, `SAB`, `SLT`, `SAA` | Fast selection and filtering of similar objects by layer, entity type, color, block. | [📥 `Selection.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/Selection.zip) | [`Selection.lsp`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/SELECTION/Selection.lsp) | [`/SELECTION/`](./LISP/Published/SELECTION/) |
-| **Visibility Management**| `HH`, `IL`, `HR` | Temporarily isolate/hide and restore visibility of selected drawing elements. | [📥 `HIDE_SHOW.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/HIDE_SHOW.zip) | [`HIDE_SHOW.LSP`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/HIDE_SHOW/HIDE_SHOW.LSP) | [`/HIDE_SHOW/`](./LISP/Published/HIDE_SHOW/) |
+| **Visibility Management** | `HH`, `IL`, `HR` | Temporarily isolate/hide and restore visibility of selected drawing elements. | [📥 `HIDE_SHOW.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/HIDE_SHOW.zip) | [`HIDE_SHOW.LSP`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/HIDE_SHOW/HIDE_SHOW.LSP) | [`/HIDE_SHOW/`](./LISP/Published/HIDE_SHOW/) |
 | **Create Similar** | `CS` | Quickly spawn new entities matching existing element properties (ADDSELECTED wrapper). | [📥 `CREATE_SIMILAR.zip`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/Downloads/CREATE_SIMILAR.zip) | [`CREATE SIMILAR.LSP`](https://github.com/PRADUL-P/Tools-for-AutoCAD/raw/main/LISP/Published/Create%20Similar/CREATE%20SIMILAR.LSP) | [`/Create Similar/`](./LISP/Published/Create%20Similar/) |
 
 ---
@@ -64,7 +99,7 @@ Tools in this section are in the **testing and refinement phase** awaiting valid
 
 | Toolset | Commands | Description | Folder |
 |---|---|---|---|
-| **Auto-Dimensioning** | `ADIM`, `AUTODIM`, `AD` | Smart Auto-Dimensioning suite: Bounding Box (overall W/H), Segments (each edge), and Chain (continuous grid). | [`/LISP/Testing/AUTODIM/`](./LISP/Testing/AUTODIM/) |
+| **Auto-Dimensioning** | `ADIM`, `AUTODIM`, `AD` | Smart Auto-Dimensioning suite: Segments (Lines/Curves/Circles), Bounding Box (overall W/H), and Chain (continuous grid). | [`/LISP/Testing/AUTODIM/`](./LISP/Testing/AUTODIM/) |
 
 ---
 
@@ -72,21 +107,18 @@ Tools in this section are in the **testing and refinement phase** awaiting valid
 
 *Note: The tools below are currently in research & development and are planned for future release:*
 
-* **Two-Way Live Section Tag Synchronizer (`TWO_WAY_SYNC`)**:  
-  Bidirectional real-time live synchronization between matching callout/section tags across drawings and viewports using AutoLISP Object Reactors.
-
-* **Dynamic Field-Based Section Linker (`LINK_TEXT`)**:  
-  Automated text-linking using native AutoCAD DWG Field codes (`%<\AcObjProp ...>%`) across horizontal, vertical, and detail sections.
+* **Two-Way Live Section Tag Synchronizer (`TWO_WAY_SYNC`)** — Bidirectional real-time live synchronization between matching callout/section tags across drawings and viewports using AutoLISP Object Reactors.
+* **Dynamic Field-Based Section Linker (`LINK_TEXT`)** — Automated text-linking using native AutoCAD DWG Field codes (`%<\AcObjProp ...>%`) across horizontal, vertical, and detail sections.
 
 ---
 
 ## 🚀 How to Load & Use
 
-### Method 1: APPLOAD (Recommended)
+### Method 1: `APPLOAD` (Recommended)
 1. In AutoCAD, type `APPLOAD` and press **Enter**.
-2. Navigate to the desired `.lsp` file inside the `LISP/Published/` or `LISP/Testing/` subfolders.
+2. Navigate to the desired `.lsp` file inside `LISP/Published/` (or extract from a downloaded `.zip`).
 3. Click **Load**.
-4. *(Optional)* Add production scripts to your **Startup Suite** (briefcase icon) to keep them loaded automatically in every drawing session.
+4. *(Optional)* Add your favorite scripts to the **Startup Suite** (briefcase icon) to keep them loaded automatically in every drawing session.
 
 ### Method 2: Command Line Direct Load
 ```lisp
@@ -100,3 +132,9 @@ Tools in this section are in the **testing and refinement phase** awaiting valid
 ;; Testing Tools
 (load "E:/AUTOCAD/Tools-for-AutoCAD/LISP/Testing/AUTODIM/AUTODIM.lsp")
 ```
+
+---
+
+<p align="center">
+  Made with ❤️ by <strong>LUDARP</strong> • <a href="https://github.com/PRADUL-P/Tools-for-AutoCAD">Tools for AutoCAD</a>
+</p>
